@@ -8,7 +8,7 @@ import yaml
 
 
 def generate_launch_description():
-    config_file = "/home/lavraro/Documents/ws/vehicle.yaml"
+    config_file = "/home/gdsbs/ros2_ws/vehicle.yaml"
     # Leer YAML
     with open(config_file, 'r') as f:
         config = yaml.safe_load(f)

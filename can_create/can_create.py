@@ -12,7 +12,7 @@ class CanCreateNode(Node):
         self.buses = {}
         self.can_publishers = {}
 
-        can_list = ['can0', 'can1']
+        can_list = ['can0', 'can1'] ##### Modificar aqui el numero de lineas CAN
 
         for can_name in can_list:
             try:
