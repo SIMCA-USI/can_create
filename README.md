@@ -1,4 +1,4 @@
-# can_create
+# CanCreate
 
 Repositorio para crear y gestionar nodos **socket-can** en **ROS 2**, así como nodos de traducción de mensajes CAN de manera sencilla.
 
