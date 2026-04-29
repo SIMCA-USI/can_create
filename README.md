@@ -1,14 +1,12 @@
 # CanCreate
 
-Repositorio para crear y gestionar nodos **socket-can** en **ROS 2**, así como nodos de traducción de mensajes CAN de manera sencilla.
+Repositorio para crear y gestionar nodos **socket-can** en **ROS 2**.
 
 ## Descripción
 
 Este repositorio permite:
 
 - Crear nodos socket-CAN fácilmente en ROS 2.
-- Configurar nodos de traducción de mensajes CAN según sea necesario.
-- Ajustar dinámicamente el número de líneas CAN y remappings.
 
 ## Instalación y Configuración
 
@@ -16,11 +14,8 @@ Este repositorio permite:
    Ve al archivo `launch` correspondiente y modifica la ruta al archivo `vehicle.yaml` si no se encuentra en la ruta por defecto.
 
 2. **Configurar el número de líneas CAN:**  
-   Abre el nodo `can_create` y modifica la lista de líneas CAN según tus necesidades. Puedes aumentar o disminuir el número de líneas fácilmente.
+   Abre el Launch y añade tantos nodos por cada linea de can que tengas
 
-3. **Configurar nodos de traducción (opcional):**  
-   - Si no necesitas la capa de traducción, elimina los nodos correspondientes del archivo `launch`.  
-   - Si se necesita, ajusta los `remappings` según sea necesario para adaptarlos a tu proyecto.
 
 ## Uso
 
