@@ -20,4 +20,4 @@ Este repositorio permite:
 ## Uso
 
 1. Lanza los nodos modificando el launch file según tu configuración:  
-   ros2 launch can_create can.launch.py
+   ros2 launch CanBridge can_bridge.launch.py

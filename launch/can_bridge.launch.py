@@ -7,7 +7,8 @@ from launch.launch_description_sources import PythonLaunchDescriptionSource
 import yaml
 
 def generate_launch_description():
-    config_file = "/home/gdsbs/ros2_ws/vehicle.yaml"
+    ros_ws = os.environ.get('ROS_WS', os.path.expanduser('~/ros2_ws'))
+    config_file = os.path.join(ros_ws, 'vehicle.yaml')
     # Leer YAML
     with open(config_file, 'r') as f:
         config = yaml.safe_load(f)
@@ -17,7 +18,7 @@ def generate_launch_description():
     return LaunchDescription([
         # Nodo para el bus can0
         Node(
-            package='can_cpp_bridge',
+            package='CanBridge',
             executable='can_create',
             name='can_node_can0',       # Nombre único para el nodo en la red ROS2
             output='screen',
@@ -29,10 +30,11 @@ def generate_launch_description():
         
         # Nodo para el bus can1 (descomenta si lo necesitas)
         # Node(
-        #     package='can_cpp_bridge',
+        #     package='CanBridge',
         #     executable='can_create',
         #     name='can_node_can1',
         #     output='screen',
+        #     namespace=id_vehicle,
         #     parameters=[
         #         {'can_interface': 'can1'}
         #     ]
